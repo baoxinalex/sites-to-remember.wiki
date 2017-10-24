@@ -1,4 +1,5 @@
-http://www.java2s.com/ </br>
+<h2>Interesting mock project ideas</h2>
+<p>http://www.java2s.com/ </br>
 
 http://www.softwaredeveloperbootcamp.com/the-best-practice-projects-for-improving-java-programming-skills/ </br>
 
@@ -9,3 +10,7 @@ https://www.reddit.com/r/learnprogramming/comments/2a9ygh/1000_beginner_programm
 https://nobugsproject.com/<br/> 100days java challenge and best practices</br>
 
 http://www.luv2code.com</br>
+</p>
+<h2>Design Pattern</h2>
+<p>Dependency Injection</br>
+https://www.journaldev.com/2394/java-dependency-injection-design-pattern-example-tutorial</p>
