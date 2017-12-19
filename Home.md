@@ -10,10 +10,11 @@ https://www.reddit.com/r/learnprogramming/comments/2a9ygh/1000_beginner_programm
 https://nobugsproject.com/<br/> 100days java challenge and best practices</br>
 
 http://www.luv2code.com</br>
+
+OBJ11-J.+Be+wary+of+letting+constructors+throw+exceptions</br>
 </p>
 <h2>Design Pattern</h2>
 <p>Dependency Injection</p>
 https://www.journaldev.com/2394/java-dependency-injection-design-pattern-example-tutorial</br>
 https://www.cs.colorado.edu/~kena/classes/5448/f12/
 
-https://wiki.sei.cmu.edu/confluence/display/java/OBJ11-J.+Be+wary+of+letting+constructors+throw+exceptions
