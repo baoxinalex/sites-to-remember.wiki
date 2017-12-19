@@ -11,7 +11,7 @@ https://nobugsproject.com/<br/> 100days java challenge and best practices</br>
 
 http://www.luv2code.com</br>
 
-OBJ11-J.+Be+wary+of+letting+constructors+throw+exceptions</br>
+https://wiki.sei.cmu.edu/confluence/display/java/OBJ11-J.+Be+wary+of+letting+constructors+throw+exceptions</br>
 </p>
 <h2>Design Pattern</h2>
 <p>Dependency Injection</p>
