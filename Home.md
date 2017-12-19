@@ -15,3 +15,5 @@ http://www.luv2code.com</br>
 <p>Dependency Injection</p>
 https://www.journaldev.com/2394/java-dependency-injection-design-pattern-example-tutorial</br>
 https://www.cs.colorado.edu/~kena/classes/5448/f12/
+
+https://wiki.sei.cmu.edu/confluence/display/java/OBJ11-J.+Be+wary+of+letting+constructors+throw+exceptions
